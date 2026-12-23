@@ -1,4 +1,4 @@
-name: Studio NuGet Release
+name: Verify Studio
 
 on:
   workflow_dispatch:
@@ -35,19 +35,18 @@ env:
   STUDIO_PACKAGE_PROJECT: app/TurtlePath.Studio.Package/TurtlePath.Studio.Package.csproj
   STUDIO_TARGET_FRAMEWORK: net10.0-windows10.0.19041.0
   STUDIO_RUNTIME: win-x64
-  NUGET_SOURCE: https://api.nuget.org/v3/index.json
-  NUGET_USER: ${{ vars.NUGET_USER }}
 
 jobs:
   release:
     runs-on: windows-latest
     permissions:
-      contents: write
-      id-token: write
+      contents: read
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Install .NET SDK
         uses: actions/setup-dotnet@v4
@@ -118,59 +117,10 @@ jobs:
           "zip=$zip" >> $env:GITHUB_OUTPUT
         id: zip
 
-      - name: Create or update Studio release tag
-        shell: pwsh
-        env:
-          STUDIO_VERSION: ${{ steps.version.outputs.version }}
-        run: |
-          $tag = "studio-v$env:STUDIO_VERSION"
-          $head = (git rev-parse HEAD).Trim()
 
-          git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
-
-          git tag --force $tag $head
-          git push --force origin ("refs/tags/{0}" -f $tag)
-
-          "tag=$tag" >> $env:GITHUB_OUTPUT
-        id: release_tag
-
-      - name: Create or update GitHub Studio release
-        uses: softprops/action-gh-release@v2
+      - name: Retain Studio verification outputs
+        uses: actions/upload-artifact@v4
         with:
-          tag_name: ${{ steps.release_tag.outputs.tag }}
-          name: ${{ steps.release_tag.outputs.tag }}
-          body: |
-            TurtlePath Studio ${{ steps.version.outputs.version }}
-
-            Install or update it with:
-
-            ```powershell
-            dotnet tool update -g TurtlePath.Studio.Tool
-            turtlepath-studio update
-            ```
-          draft: false
-          prerelease: false
-          files: |
-            ${{ runner.temp }}\studio-nupkg\TurtlePath.Studio.${{ steps.version.outputs.version }}.nupkg
-            ${{ steps.zip.outputs.zip }}
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Validate NuGet trusted publishing user
-        shell: bash
-        run: test -n "$NUGET_USER"
-
-      - name: NuGet trusted publishing login
-        uses: NuGet/login@v1
-        id: nuget_login
-        with:
-          user: ${{ env.NUGET_USER }}
-
-      - name: Push Studio package
-        shell: pwsh
-        run: |
-          dotnet nuget push "${{ runner.temp }}\studio-nupkg\TurtlePath.Studio.${{ steps.version.outputs.version }}.nupkg" `
-            --api-key "${{ steps.nuget_login.outputs.NUGET_API_KEY }}" `
-            --source "${{ env.NUGET_SOURCE }}" `
-            --skip-duplicate
+          name: studio-verification
+          path: ${{ steps.zip.outputs.zip }}
+          if-no-files-found: error
