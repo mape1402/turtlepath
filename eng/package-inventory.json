@@ -1,0 +1,384 @@
+{
+  "packages": [
+    {
+      "id": "TurtlePath.Template.HeroesShowcase",
+      "project": "demos/TurtlePath.Template.HeroesShowcase/TurtlePath.Template.HeroesShowcase.csproj",
+      "kind": "template",
+      "frameworks": []
+    },
+    {
+      "id": "TurtlePath.Abstractions",
+      "project": "src/TurtlePath.Abstractions/TurtlePath.Abstractions.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.AutoMapper",
+      "project": "src/TurtlePath.AutoMapper/TurtlePath.AutoMapper.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Automations.AspNetCore",
+      "project": "src/TurtlePath.Automations.AspNetCore/TurtlePath.Automations.AspNetCore.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Automations.Pigeon",
+      "project": "src/TurtlePath.Automations.Pigeon/TurtlePath.Automations.Pigeon.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Automations",
+      "project": "src/TurtlePath.Automations/TurtlePath.Automations.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Crabalidator",
+      "project": "src/TurtlePath.Crabalidator/TurtlePath.Crabalidator.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.DataScorpio",
+      "project": "src/TurtlePath.DataScorpio/TurtlePath.DataScorpio.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Domain",
+      "project": "src/TurtlePath.Domain/TurtlePath.Domain.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.EntityFrameworkCore",
+      "project": "src/TurtlePath.EntityFrameworkCore/TurtlePath.EntityFrameworkCore.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.EventSourcing",
+      "project": "src/TurtlePath.EventSourcing/TurtlePath.EventSourcing.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.ExceptionHandling.AspNetCore",
+      "project": "src/TurtlePath.ExceptionHandling.AspNetCore/TurtlePath.ExceptionHandling.AspNetCore.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.ExceptionHandling.Consumers",
+      "project": "src/TurtlePath.ExceptionHandling.Consumers/TurtlePath.ExceptionHandling.Consumers.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.ExceptionHandling.Workers",
+      "project": "src/TurtlePath.ExceptionHandling.Workers/TurtlePath.ExceptionHandling.Workers.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.ExceptionHandling",
+      "project": "src/TurtlePath.ExceptionHandling/TurtlePath.ExceptionHandling.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.FluentValidation",
+      "project": "src/TurtlePath.FluentValidation/TurtlePath.FluentValidation.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Jobs",
+      "project": "src/TurtlePath.Jobs/TurtlePath.Jobs.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.OctoMap",
+      "project": "src/TurtlePath.OctoMap/TurtlePath.OctoMap.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Sieve",
+      "project": "src/TurtlePath.Sieve/TurtlePath.Sieve.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Spider.Transactions",
+      "project": "src/TurtlePath.Spider.Transactions/TurtlePath.Spider.Transactions.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Spider",
+      "project": "src/TurtlePath.Spider/TurtlePath.Spider.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Studio.Tool",
+      "project": "src/TurtlePath.Studio.Tool/TurtlePath.Studio.Tool.csproj",
+      "kind": "tool",
+      "frameworks": [
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Testing.EntityFrameworkCore",
+      "project": "src/TurtlePath.Testing.EntityFrameworkCore/TurtlePath.Testing.EntityFrameworkCore.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Testing.EventSourcing",
+      "project": "src/TurtlePath.Testing.EventSourcing/TurtlePath.Testing.EventSourcing.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Testing.Integration",
+      "project": "src/TurtlePath.Testing.Integration/TurtlePath.Testing.Integration.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Testing",
+      "project": "src/TurtlePath.Testing/TurtlePath.Testing.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath",
+      "project": "src/TurtlePath/TurtlePath.csproj",
+      "kind": "library",
+      "frameworks": [
+        "net9.0",
+        "net10.0"
+      ]
+    },
+    {
+      "id": "TurtlePath.Template",
+      "project": "templates/TurtlePath.Template/TurtlePath.Template.csproj",
+      "kind": "template",
+      "frameworks": []
+    }
+  ],
+  "auxiliaryPackages": [
+    {
+      "id": "TurtlePath.Studio",
+      "project": "app/TurtlePath.Studio.Package/TurtlePath.Studio.Package.csproj",
+      "kind": "windows-application-payload",
+      "projectFrameworks": [
+        "net10.0"
+      ],
+      "frameworks": [],
+      "packageType": "Dependency",
+      "includeSymbols": false
+    },
+    {
+      "id": "TurtlePath.Template.Documentation",
+      "project": "docs/TurtlePath.Template.Documentation/TurtlePath.Template.Documentation.csproj",
+      "kind": "documentation-content",
+      "projectFrameworks": [
+        "net10.0"
+      ],
+      "frameworks": [],
+      "packageType": "Dependency",
+      "includeSymbols": false
+    },
+    {
+      "id": "TurtlePath.Analyzers",
+      "project": "src/TurtlePath.Analyzers/TurtlePath.Analyzers.csproj",
+      "kind": "analyzer",
+      "projectFrameworks": [
+        "netstandard2.0"
+      ],
+      "frameworks": [],
+      "packageType": "Analyzer",
+      "includeSymbols": true
+    }
+  ],
+  "excludedProjects": [
+    "app/TurtlePath.Studio.Abstractions/TurtlePath.Studio.Abstractions.csproj",
+    "app/TurtlePath.Studio.Application/TurtlePath.Studio.Application.csproj",
+    "app/TurtlePath.Studio.Infrastructure/TurtlePath.Studio.Infrastructure.csproj",
+    "app/TurtlePath.Studio.Package/TurtlePath.Studio.Package.csproj",
+    "app/TurtlePath.Studio.Updater/TurtlePath.Studio.Updater.csproj",
+    "benchmarks/TurtlePath.Benchmarks/TurtlePath.Benchmarks.csproj",
+    "samples/TurtlePath.Samples.Basic/TurtlePath.Samples.Basic.csproj",
+    "samples/TurtlePath.Samples.Testing/TurtlePath.Samples.Testing.csproj",
+    "src/TurtlePath.Analyzers/TurtlePath.Analyzers.csproj",
+    "tests/TurtlePath.Analyzers.Tests/TurtlePath.Analyzers.Tests.csproj",
+    "tests/TurtlePath.Automations.AspNetCore.Tests/TurtlePath.Automations.AspNetCore.Tests.csproj",
+    "tests/TurtlePath.Automations.Pigeon.Tests/TurtlePath.Automations.Pigeon.Tests.csproj",
+    "tests/TurtlePath.Automations.Tests/TurtlePath.Automations.Tests.csproj",
+    "tests/TurtlePath.DataScorpio.Tests/TurtlePath.DataScorpio.Tests.csproj",
+    "tests/TurtlePath.EventSourcing.Tests/TurtlePath.EventSourcing.Tests.csproj",
+    "tests/TurtlePath.Spider.Tests/TurtlePath.Spider.Tests.csproj",
+    "tests/TurtlePath.Spider.Transactions.Tests/TurtlePath.Spider.Transactions.Tests.csproj",
+    "tests/TurtlePath.Studio.Tests/TurtlePath.Studio.Tests.csproj",
+    "tests/TurtlePath.Testing.EntityFrameworkCore.Tests/TurtlePath.Testing.EntityFrameworkCore.Tests.csproj",
+    "tests/TurtlePath.Testing.EventSourcing.Tests/TurtlePath.Testing.EventSourcing.Tests.csproj",
+    "tests/TurtlePath.Testing.Integration.Tests/TurtlePath.Testing.Integration.Tests.csproj",
+    "tests/TurtlePath.Testing.Tests/TurtlePath.Testing.Tests.csproj",
+    "tests/TurtlePath.Tests/TurtlePath.Tests.csproj"
+  ],
+  "verificationProjects": [
+    "app/TurtlePath.Studio.Abstractions/TurtlePath.Studio.Abstractions.csproj",
+    "app/TurtlePath.Studio.Application/TurtlePath.Studio.Application.csproj",
+    "app/TurtlePath.Studio.Infrastructure/TurtlePath.Studio.Infrastructure.csproj",
+    "app/TurtlePath.Studio.Package/TurtlePath.Studio.Package.csproj",
+    "app/TurtlePath.Studio.Updater/TurtlePath.Studio.Updater.csproj",
+    "benchmarks/TurtlePath.Benchmarks/TurtlePath.Benchmarks.csproj",
+    "demos/TurtlePath.Template.HeroesShowcase/TurtlePath.Template.HeroesShowcase.csproj",
+    "samples/TurtlePath.Samples.Basic/TurtlePath.Samples.Basic.csproj",
+    "samples/TurtlePath.Samples.Testing/TurtlePath.Samples.Testing.csproj",
+    "src/TurtlePath.Abstractions/TurtlePath.Abstractions.csproj",
+    "src/TurtlePath.Analyzers/TurtlePath.Analyzers.csproj",
+    "src/TurtlePath.AutoMapper/TurtlePath.AutoMapper.csproj",
+    "src/TurtlePath.Automations.AspNetCore/TurtlePath.Automations.AspNetCore.csproj",
+    "src/TurtlePath.Automations.Pigeon/TurtlePath.Automations.Pigeon.csproj",
+    "src/TurtlePath.Automations/TurtlePath.Automations.csproj",
+    "src/TurtlePath.Crabalidator/TurtlePath.Crabalidator.csproj",
+    "src/TurtlePath.DataScorpio/TurtlePath.DataScorpio.csproj",
+    "src/TurtlePath.Domain/TurtlePath.Domain.csproj",
+    "src/TurtlePath.EntityFrameworkCore/TurtlePath.EntityFrameworkCore.csproj",
+    "src/TurtlePath.EventSourcing/TurtlePath.EventSourcing.csproj",
+    "src/TurtlePath.ExceptionHandling.AspNetCore/TurtlePath.ExceptionHandling.AspNetCore.csproj",
+    "src/TurtlePath.ExceptionHandling.Consumers/TurtlePath.ExceptionHandling.Consumers.csproj",
+    "src/TurtlePath.ExceptionHandling.Workers/TurtlePath.ExceptionHandling.Workers.csproj",
+    "src/TurtlePath.ExceptionHandling/TurtlePath.ExceptionHandling.csproj",
+    "src/TurtlePath.FluentValidation/TurtlePath.FluentValidation.csproj",
+    "src/TurtlePath.Jobs/TurtlePath.Jobs.csproj",
+    "src/TurtlePath.OctoMap/TurtlePath.OctoMap.csproj",
+    "src/TurtlePath.Sieve/TurtlePath.Sieve.csproj",
+    "src/TurtlePath.Spider.Transactions/TurtlePath.Spider.Transactions.csproj",
+    "src/TurtlePath.Spider/TurtlePath.Spider.csproj",
+    "src/TurtlePath.Studio.Tool/TurtlePath.Studio.Tool.csproj",
+    "src/TurtlePath.Testing.EntityFrameworkCore/TurtlePath.Testing.EntityFrameworkCore.csproj",
+    "src/TurtlePath.Testing.EventSourcing/TurtlePath.Testing.EventSourcing.csproj",
+    "src/TurtlePath.Testing.Integration/TurtlePath.Testing.Integration.csproj",
+    "src/TurtlePath.Testing/TurtlePath.Testing.csproj",
+    "src/TurtlePath/TurtlePath.csproj",
+    "templates/TurtlePath.Template/TurtlePath.Template.csproj",
+    "tests/TurtlePath.Analyzers.Tests/TurtlePath.Analyzers.Tests.csproj",
+    "tests/TurtlePath.Automations.AspNetCore.Tests/TurtlePath.Automations.AspNetCore.Tests.csproj",
+    "tests/TurtlePath.Automations.Pigeon.Tests/TurtlePath.Automations.Pigeon.Tests.csproj",
+    "tests/TurtlePath.Automations.Tests/TurtlePath.Automations.Tests.csproj",
+    "tests/TurtlePath.DataScorpio.Tests/TurtlePath.DataScorpio.Tests.csproj",
+    "tests/TurtlePath.EventSourcing.Tests/TurtlePath.EventSourcing.Tests.csproj",
+    "tests/TurtlePath.Spider.Tests/TurtlePath.Spider.Tests.csproj",
+    "tests/TurtlePath.Spider.Transactions.Tests/TurtlePath.Spider.Transactions.Tests.csproj",
+    "tests/TurtlePath.Studio.Tests/TurtlePath.Studio.Tests.csproj",
+    "tests/TurtlePath.Testing.EntityFrameworkCore.Tests/TurtlePath.Testing.EntityFrameworkCore.Tests.csproj",
+    "tests/TurtlePath.Testing.EventSourcing.Tests/TurtlePath.Testing.EventSourcing.Tests.csproj",
+    "tests/TurtlePath.Testing.Integration.Tests/TurtlePath.Testing.Integration.Tests.csproj",
+    "tests/TurtlePath.Testing.Tests/TurtlePath.Testing.Tests.csproj",
+    "tests/TurtlePath.Tests/TurtlePath.Tests.csproj"
+  ],
+  "testProjects": [
+    "tests/TurtlePath.Analyzers.Tests/TurtlePath.Analyzers.Tests.csproj",
+    "tests/TurtlePath.Automations.AspNetCore.Tests/TurtlePath.Automations.AspNetCore.Tests.csproj",
+    "tests/TurtlePath.Automations.Pigeon.Tests/TurtlePath.Automations.Pigeon.Tests.csproj",
+    "tests/TurtlePath.Automations.Tests/TurtlePath.Automations.Tests.csproj",
+    "tests/TurtlePath.DataScorpio.Tests/TurtlePath.DataScorpio.Tests.csproj",
+    "tests/TurtlePath.EventSourcing.Tests/TurtlePath.EventSourcing.Tests.csproj",
+    "tests/TurtlePath.Spider.Tests/TurtlePath.Spider.Tests.csproj",
+    "tests/TurtlePath.Spider.Transactions.Tests/TurtlePath.Spider.Transactions.Tests.csproj",
+    "tests/TurtlePath.Studio.Tests/TurtlePath.Studio.Tests.csproj",
+    "tests/TurtlePath.Testing.EntityFrameworkCore.Tests/TurtlePath.Testing.EntityFrameworkCore.Tests.csproj",
+    "tests/TurtlePath.Testing.EventSourcing.Tests/TurtlePath.Testing.EventSourcing.Tests.csproj",
+    "tests/TurtlePath.Testing.Integration.Tests/TurtlePath.Testing.Integration.Tests.csproj",
+    "tests/TurtlePath.Testing.Tests/TurtlePath.Testing.Tests.csproj",
+    "tests/TurtlePath.Tests/TurtlePath.Tests.csproj"
+  ],
+  "coverage": {
+    "lineMinimum": 0,
+    "branchMinimum": 0,
+    "baselineEvidence": "The original TurtlePath workflow ran each native test project and defined no line or branch coverage floor. Cobertura is retained as shared profile evidence only. EC-360.",
+    "report": "artifacts/coverage/coverage.cobertura.xml"
+  }
+}
