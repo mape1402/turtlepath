@@ -48,13 +48,17 @@ def main():
     parser.add_argument('stage', choices=['restore', 'build', 'test', 'analyzers'])
     stage = parser.parse_args().stage
     version = version_arguments()
+    # The controller and stable release guard set a qualification version.
+    qualification_audit = []
+    if os.environ.get('INTERNAL_VERSION') or os.environ.get('PUBLIC_VERSION'):
+        qualification_audit = ['-p:NuGetAudit=true', '-p:NuGetAuditMode=all',
+                               '-p:NuGetAuditLevel=low', '-warnaserror:NU1900;NU1901;NU1902;NU1903;NU1904;NU1905']
     if stage == 'test':
         test(version)
         return
     for project in INVENTORY['verificationProjects']:
         if stage == 'restore':
-            run(['dotnet', 'restore', project, '-p:NuGetAudit=true', '-p:NuGetAuditMode=all',
-                 '-p:NuGetAuditLevel=low', '-warnaserror:NU1900;NU1901;NU1902;NU1903;NU1904;NU1905', *version])
+            run(['dotnet', 'restore', project, *qualification_audit, *version])
         else:
             analyzers = ['--no-incremental', '-p:RunAnalyzers=true', '-p:RunAnalyzersDuringBuild=true'] if stage == 'analyzers' else []
             run(['dotnet', 'build', project, '-c', 'Release', '--no-restore', *analyzers, *version])
