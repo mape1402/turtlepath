@@ -16,6 +16,17 @@
       ]
     },
     {
+      "id": "TurtlePath.Analyzers",
+      "project": "src/TurtlePath.Analyzers/TurtlePath.Analyzers.csproj",
+      "kind": "analyzer",
+      "projectFrameworks": [
+        "netstandard2.0"
+      ],
+      "frameworks": [],
+      "packageType": "Analyzer",
+      "includeSymbols": true
+    },
+    {
       "id": "TurtlePath.AutoMapper",
       "project": "src/TurtlePath.AutoMapper/TurtlePath.AutoMapper.csproj",
       "kind": "library",
@@ -268,17 +279,6 @@
       "frameworks": [],
       "packageType": "Dependency",
       "includeSymbols": false
-    },
-    {
-      "id": "TurtlePath.Analyzers",
-      "project": "src/TurtlePath.Analyzers/TurtlePath.Analyzers.csproj",
-      "kind": "analyzer",
-      "projectFrameworks": [
-        "netstandard2.0"
-      ],
-      "frameworks": [],
-      "packageType": "Analyzer",
-      "includeSymbols": true
     }
   ],
   "excludedProjects": [
@@ -380,5 +380,12 @@
     "branchMinimum": 0,
     "baselineEvidence": "The original TurtlePath workflow ran each native test project and defined no line or branch coverage floor. Cobertura is retained as shared profile evidence only. EC-360.",
     "report": "artifacts/coverage/coverage.cobertura.xml"
-  }
+  },
+  "nonNuGetArtifacts": [
+    {
+      "path": "TurtlePath.Studio.<version>.zip",
+      "kind": "windows-application-archive",
+      "workflow": ".github/workflows/studio-release.yml"
+    }
+  ]
 }
