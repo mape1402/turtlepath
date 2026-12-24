@@ -1,0 +1,11 @@
+name: Build and Release (verification compatibility)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    uses: ./.github/workflows/library-verification.yml
