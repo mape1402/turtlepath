@@ -314,6 +314,7 @@
     "app/TurtlePath.Studio.Updater/TurtlePath.Studio.Updater.csproj",
     "benchmarks/TurtlePath.Benchmarks/TurtlePath.Benchmarks.csproj",
     "demos/TurtlePath.Template.HeroesShowcase/TurtlePath.Template.HeroesShowcase.csproj",
+    "docs/TurtlePath.Template.Documentation/TurtlePath.Template.Documentation.csproj",
     "samples/TurtlePath.Samples.Basic/TurtlePath.Samples.Basic.csproj",
     "samples/TurtlePath.Samples.Testing/TurtlePath.Samples.Testing.csproj",
     "src/TurtlePath.Abstractions/TurtlePath.Abstractions.csproj",
