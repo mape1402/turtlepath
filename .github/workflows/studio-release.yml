@@ -64,6 +64,22 @@ jobs:
       - name: Restore MAUI workloads
         run: dotnet workload restore "${{ env.STUDIO_PROJECT }}"
 
+      - name: Restore Studio with complete dependency audit
+        shell: pwsh
+        run: >
+          dotnet restore "${{ env.STUDIO_PROJECT }}"
+          --runtime "${{ env.STUDIO_RUNTIME }}"
+          -p:NuGetAudit=true -p:NuGetAuditMode=all -p:NuGetAuditLevel=low
+          '-warnaserror:NU1900,NU1901,NU1902,NU1903,NU1904,NU1905'
+
+      - name: Retain complete Studio dependency reports
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force artifacts/security | Out-Null
+          dotnet list "${{ env.STUDIO_PROJECT }}" package --vulnerable --include-transitive --format json --no-restore > artifacts/security/studio-audit.json
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          dotnet list "${{ env.STUDIO_PROJECT }}" package --include-transitive --format json --no-restore > artifacts/security/studio-inventory.json
+
       - name: Publish Studio payload
         shell: pwsh
         run: |
@@ -71,6 +87,7 @@ jobs:
           New-Item -ItemType Directory -Force $payload | Out-Null
 
           dotnet publish "${{ env.STUDIO_PROJECT }}" `
+            --no-restore `
             --configuration Release `
             --framework "${{ env.STUDIO_TARGET_FRAMEWORK }}" `
             --runtime "${{ env.STUDIO_RUNTIME }}" `
@@ -124,3 +141,11 @@ jobs:
           name: studio-verification
           path: ${{ steps.zip.outputs.zip }}
           if-no-files-found: error
+
+      - name: Retain Studio dependency audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: studio-dependency-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/security/
+          if-no-files-found: warn
