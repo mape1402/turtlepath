@@ -140,7 +140,7 @@ jobs:
 
 
       - name: Retain Studio verification outputs
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: studio-verification
           path: ${{ steps.zip.outputs.zip }}
@@ -148,7 +148,7 @@ jobs:
 
       - name: Retain Studio dependency audit evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: studio-dependency-audit-${{ github.run_id }}-${{ github.run_attempt }}
           path: artifacts/security/
