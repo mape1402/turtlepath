@@ -68,7 +68,10 @@ def qualify_reports(filtered, inventory, restored_scope):
 def restored_projects():
     """Match the evaluated inventory to actual project.assets.json identities."""
     inventory = json.loads((ROOT / 'eng/package-inventory.json').read_text())
-    paths = [package['project'] for package in inventory['packages']] + inventory['excludedProjects']
+    paths = inventory['verificationProjects']
+    declared = {package['project'] for package in inventory['packages'] + inventory.get('auxiliaryPackages', [])}
+    if set(paths) != declared | set(inventory['excludedProjects']):
+        raise ValueError('Verification scope must cover every declared package and excluded project.')
     result = {}
     for relative in paths:
         path = (ROOT / relative).resolve()
